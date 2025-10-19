@@ -1,0 +1,113 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "order": [
+    "collection-header",
+    "main",
+    "recent-viewed"
+  ],
+  "sections": {
+    "collection-header": {
+      "settings": {
+        "collection_all_desc": "",
+        "color_scheme": "dark",
+        "container": "container-fluid",
+        "enable_bg_zoom_effect": true,
+        "enable_parallax": false,
+        "image_position": "background",
+        "layout": "inside",
+        "padding_bottom": 50,
+        "padding_top": 36,
+        "parallax_direction": "vertical",
+        "show_desc": true,
+        "text_alignment": "center",
+        "text_color": "inherit",
+        "upper_title": false
+      },
+      "type": "collection-page-header"
+    },
+    "main": {
+      "block_order": [
+        "banner_promotion_KppNc9"
+      ],
+      "blocks": {
+        "banner_promotion_KppNc9": {
+          "settings": {
+            "button_fixed": false,
+            "button_label": "Shop The Sale",
+            "button_size": "",
+            "button_style": "m-button--primary",
+            "color_scheme": "dark",
+            "content_alignment": "center",
+            "content_position": "bottom_center",
+            "link": "",
+            "subtitle": "Online Exclusive",
+            "text_color": "white",
+            "text_size": "medium",
+            "title": "SALE UP TO 25% OFF"
+          },
+          "type": "banner_promotion"
+        }
+      },
+      "custom_css": [
+        ".m-banner-promotion {order: 3 !important; margin-top: 30px; margin-bottom: 0;}",
+        ".m-collection-filters-form {margin-bottom: 0;}"
+      ],
+      "settings": {
+        "change_product_variant_on_fitlering": true,
+        "collapsed_groups": "Product type, Brand, Vendor, Size",
+        "color_swatches": "color,colour,couleur,farbe",
+        "color_swatches_design": "list",
+        "container": "container-fluid",
+        "filters_type": "storefront_filters",
+        "grid_columns": "4",
+        "grid_layout": "grid",
+        "limit_height": 300,
+        "limit_height_widget": true,
+        "paginate_type": "paginate",
+        "pagination_limit": 12,
+        "show_columns_switcher": true,
+        "show_filter": true,
+        "show_product_count": true,
+        "show_sorting": true,
+        "sidebar": "leftColumn",
+        "sidebar_title": "Filters"
+      },
+      "type": "main-collection-product-grid"
+    },
+    "recent-viewed": {
+      "settings": {
+        "animations": "inherit",
+        "color_scheme": "",
+        "column_gap": 30,
+        "columns": 5,
+        "container": "container-fluid",
+        "custom_class": "",
+        "enable_slider": true,
+        "heading": "Recently Viewed Products",
+        "heading_size": "h3",
+        "hide_title": false,
+        "item_gap_mobile": 16,
+        "limit": 8,
+        "mobile_disable_slider": false,
+        "padding_bottom": 100,
+        "padding_top": 40,
+        "pcard_image_ratio": "",
+        "pcard_layout": "",
+        "show_navigation": false,
+        "show_pagination": false,
+        "show_vendor": false,
+        "text_align": "left",
+        "use_scroll_mobile": true
+      },
+      "type": "recent-viewed-products"
+    }
+  }
+}
